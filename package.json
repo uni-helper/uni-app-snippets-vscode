@@ -106,7 +106,6 @@
   "devDependencies": {
     "@biomejs/biome": "^2.6.4",
     "bumpp": "^12.3.0",
-    "concurrently": "^10.0.6",
     "ultracite": "^8.1.0"
   },
   "packageManager": "npm@12.2.1",
