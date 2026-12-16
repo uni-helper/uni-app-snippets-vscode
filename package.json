@@ -50,6 +50,10 @@
         "path": "./snippets/vue-html.json"
       },
       {
+        "language": "uvue",
+        "path": "./snippets/vue-html.json"
+      },
+      {
         "language": "html",
         "path": "./snippets/vue-html.json"
       },
@@ -78,6 +82,10 @@
         "path": "./snippets/css.json"
       },
       {
+        "language": "uvue",
+        "path": "./snippets/css.json"
+      },
+      {
         "language": "javascript",
         "path": "./snippets/javascript.json"
       },
@@ -98,32 +106,24 @@
         "path": "./snippets/javascript.json"
       },
       {
+        "language": "uvue",
+        "path": "./snippets/javascript.json"
+      },
+      {
         "language": "jsonc",
         "path": "./snippets/jsonc.json"
       }
     ]
   },
   "devDependencies": {
-    "@biomejs/biome": "^2.6.4",
+    "@biomejs/biome": "^2.6.11",
     "bumpp": "^12.3.0",
-    "ultracite": "^8.1.0"
+    "ultracite": "^8.3.2"
   },
-  "packageManager": "npm@12.2.1",
+  "packageManager": "npm@12.2.3",
   "engines": {
     "node": ">=18",
     "vscode": "^1.40.0"
-  },
-  "devEngines": {
-    "runtime": {
-      "name": "node",
-      "version": "26",
-      "onFail": "warn"
-    },
-    "packageManager": {
-      "name": "npm",
-      "version": "12.2.1",
-      "onFail": "warn"
-    }
   },
   "icon": "logo.png",
   "sponsor": {
