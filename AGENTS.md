@@ -22,16 +22,16 @@ CI（`.github/workflows/ci.yml`）用 `voidzero-dev/setup-vp` 在 Node 22/24/26 
 
 ## 架构
 
-| 文件 | 作用 |
-|---|---|
-| `snippets/vue-html.json` | 平台值和内置组件（如 `<view>`），服务于 `vue-html` / `vue` / `html` |
-| `snippets/css.json` | 平台值和 uni-app CSS 变量，服务于 `css` / `less` / `scss` / `sass` / `stylus` / `vue` |
-| `snippets/jsonc.json` | 平台值和 `pages.json` 用的 `// #ifdef` 注释块，服务于 `jsonc` |
-| `snippets/javascript.json` | 平台值、环境判断、生命周期钩子和 `uni.*` API，服务于 `javascript` / `javascriptreact` / `typescript` / `typescriptreact` / `vue` |
-| `package.json` → `contributes.snippets` | 把每个片段文件映射到对应语言 ID |
-| `tests/snippets.test.mjs` | 对片段文件做结构、重复、可解析性和跨文件一致性检查 |
-| `tests/readme.test.mjs` | 断言 README 表格与片段完全对应 |
-| `tests/helpers.mjs` | 为两个测试文件加载片段、解析 README 表格 |
+| 文件                                    | 作用                                                                                                                                      |
+| --------------------------------------- | ----------------------------------------------------------------------------------------------------------------------------------------- |
+| `snippets/vue-html.json`                | 平台值和内置组件（如 `<view>`），服务于 `vue-html` / `vue` / `uvue` / `html`                                                              |
+| `snippets/css.json`                     | 平台值和 uni-app CSS 变量，服务于 `css` / `less` / `scss` / `sass` / `stylus` / `vue` / `uvue`                                            |
+| `snippets/jsonc.json`                   | 平台值和 `pages.json` 用的 `// #ifdef` 注释块，服务于 `jsonc`                                                                             |
+| `snippets/javascript.json`              | 平台值、环境判断、生命周期钩子和 `uni.*` API，服务于 `javascript` / `javascriptreact` / `typescript` / `typescriptreact` / `vue` / `uvue` |
+| `package.json` → `contributes.snippets` | 把每个片段文件映射到对应语言 ID，包含 uni-app x 的 `uvue` 语言                                                                            |
+| `tests/snippets.test.mjs`               | 对片段文件做结构、重复、可解析性和跨文件一致性检查                                                                                        |
+| `tests/readme.test.mjs`                 | 断言 README 表格与片段完全对应                                                                                                            |
+| `tests/helpers.mjs`                     | 为两个测试文件加载片段、解析 README 表格                                                                                                  |
 
 ### 片段格式约定
 
