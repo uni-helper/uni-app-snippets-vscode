@@ -34,7 +34,7 @@ export function loadReadmeRows() {
   const text = fs.readFileSync(path.join(root, "README.md"), "utf8");
   const rows = [];
   for (const line of text.split("\n")) {
-    const cells = line.split("|");
+    const cells = line.split("|").map((cell) => cell.trim());
     // A three-column row splits into ["", api, prefix, description, ""].
     if (cells.length !== 5 || cells[0] !== "") {
       continue;
